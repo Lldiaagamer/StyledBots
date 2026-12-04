@@ -1,0 +1,58 @@
+<div class="page on" id="p-dashboard">
+      <div class="dashboard-header">
+        <span class="dashboard-welcome-label">WELCOME BACK</span>
+        <div class="dashboard-welcome">
+          <div class="user-info">
+            <i class="fa-solid fa-crown crown-icon"></i>
+            <span id="dash-user">SENSEI</span>
+          </div>
+          <div class="badge-icons">
+            <i class="fa-solid fa-crown"></i>
+            <i class="fa-solid fa-gem"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+        </div>
+        
+        <div class="dashboard-balance-bar">
+          <div class="lbl"><i class="fa-solid fa-wallet"></i> BALANCE</div>
+          <div class="val">$<span id="dash-bal">0.00</span></div>
+        </div>
+      </div>
+
+      <div class="dashboard-stats-grid">
+        <div class="dashboard-stat-cube today">
+          <div class="icon-box"><i class="fa-solid fa-calendar-day"></i></div>
+          <div class="num" id="dash-today">0</div>
+          <div class="lbl">TODAY</div>
+        </div>
+        <div class="dashboard-stat-cube week">
+          <div class="icon-box"><i class="fa-solid fa-calendar-week"></i></div>
+          <div class="num" id="dash-week">0</div>
+          <div class="lbl">THIS WEEK</div>
+        </div>
+        <div class="dashboard-stat-cube month">
+          <div class="icon-box"><i class="fa-solid fa-calendar-days"></i></div>
+          <div class="num" id="dash-month">0</div>
+          <div class="lbl">THIS MONTH</div>
+        </div>
+        <div class="dashboard-stat-cube all">
+          <div class="icon-box"><i class="fa-solid fa-chart-line"></i></div>
+          <div class="num" id="dash-all">0</div>
+          <div class="lbl">ALL TIME</div>
+        </div>
+      </div>
+
+      <div class="dashboard-revenue-card">
+        <div class="icon-box"><i class="fa-solid fa-dollar-sign"></i></div>
+        <div class="lbl">MONTHLY REVENUE</div>
+        <div class="val">$<span id="dash-rev-month">0.00</span></div>
+        <div id="dash-rev-date" class="sub">January 2026</div>
+      </div>
+
+      <div class="dashboard-section-title"><i class="fa-solid fa-box"></i> ACTIVE PRODUCTS <span id="dash-prod-count" style="margin-left:auto;font-size:16px;color:var(--purple-neon);font-weight:900">0</span></div>
+      <div id="dash-products"></div>
+
+      <div class="dashboard-section-title"><i class="fa-solid fa-key"></i> RECENTLY GENERATED KEYS <span class="view-all" onclick="window.nav('hist')">View All →</span></div>
+      <div id="stock-alerts" style="background:rgba(255,159,67,0.1); border:1px solid #ff9f43; border-radius:12px; margin-bottom:16px; display:none; color:#ff9f43; font-size:12px; overflow:hidden;"></div>
+      <div id="dash-keys"></div>
+    </div>
