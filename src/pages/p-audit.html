@@ -1,0 +1,25 @@
+<div class="page" id="p-audit">
+      <div class="page-hdr"><i class="fa-solid fa-list-check" style="color:var(--purple-bright)"></i><span>Audit Log <span style="font-size:11px; background:rgba(168,85,247,0.15); padding:2px 8px; border-radius:20px;">OPERATIONS</span></span></div>
+      <div class="card">
+        <div class="card-title"><i class="fa-solid fa-clock-rotate-left"></i> System Activity Feed <span class="badge badge-purple" id="audit-count">0</span></div>
+        <div class="ip-search"><i class="fa-solid fa-magnifying-glass"></i><input type="text" placeholder="Search by user, action, or details..." oninput="window.filterAudit(this.value)"></div>
+        <div class="tbl-wrap table-responsive">
+          <table>
+            <thead>
+              <tr>
+                <th><i class="fa-solid fa-user"></i> User</th>
+                <th><i class="fa-solid fa-bolt"></i> Action</th>
+                <th><i class="fa-solid fa-circle-info"></i> Details</th>
+                <th><i class="fa-solid fa-clock"></i> Time</th>
+              </tr>
+            </thead>
+            <tbody id="audit-tb"></tbody>
+          </table>
+        </div>
+        <div id="audit-empty" style="text-align:center;padding:30px;color:var(--muted);display:none"><i class="fa-solid fa-clipboard-list" style="font-size:36px;opacity:0.4;display:block;margin-bottom:10px"></i>No activity recorded yet.</div>
+      </div>
+      <div class="card" id="owner-clear-audit" style="display:none">
+        <div class="card-title"><i class="fa-solid fa-trash"></i> Clear Audit Log</div>
+        <button class="btn btn-danger btn-full" onclick="window.clearAuditLog()"><i class="fa-solid fa-trash"></i> Clear All Activity Logs</button>
+      </div>
+    </div>

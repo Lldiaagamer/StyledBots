@@ -1,0 +1,18 @@
+<div class="page" id="p-hist">
+      <div class="page-hdr"><i class="fa-solid fa-clock-rotate-left"></i><span data-lang="key_history">Key History</span></div>
+      <div class="search-wrap"><i class="fa-solid fa-magnifying-glass"></i><input class="search-inp" type="text" data-lang-placeholder="search_keys" placeholder="Search keys, products..." oninput="window.filterHist(this.value)"></div>
+      <div class="card">
+        <div class="tbl-wrap table-responsive"><table><thead><tr><th>#</th><th><i class="fa-solid fa-key"></i> <span data-lang="key">Key</span></th><th><i class="fa-solid fa-box"></i> <span data-lang="product">Product</span></th><th><i class="fa-solid fa-tag"></i> <span data-lang="price">Price</span></th><th><i class="fa-solid fa-user"></i> <span data-lang="by">By</span></th><th><i class="fa-solid fa-calendar-days"></i> <span data-lang="time">Time</span></th><th><i class="fa-solid fa-circle-info"></i> Status</th></tr></thead><tbody id="hist-tb"></tbody></table></div>
+      </div>
+      <div class="card">
+        <div class="card-title"><i class="fa-solid fa-file-export"></i> <span data-lang="export_history">Export Key History</span></div>
+        <div class="fg"><label data-lang="product">Product</label><select class="fctl" id="exp-prod"><option value="ALL" data-lang="all_products">All Products</option></select></div>
+        <div class="export-options" style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+          <button class="btn btn-txt" onclick="window.doExport('txt')"><i class="fa-solid fa-file-lines"></i> TXT (Plain Keys)</button>
+          <button class="btn btn-txt" onclick="window.doExport('txt-full')"><i class="fa-solid fa-file-lines"></i> FULL REPORT TXT</button>
+          <button class="btn btn-pdf" onclick="window.doExport('pdf')"><i class="fa-solid fa-file-pdf"></i> Download PDF</button>
+          <button class="btn btn-csv" onclick="window.doExport('csv')"><i class="fa-solid fa-file-csv"></i> Download CSV</button>
+          <button class="btn btn-neon" style="grid-column: span 2" onclick="window.doExport('csv-bulk')"><i class="fa-solid fa-download"></i> ADVANCED BULK EXPORT (CSV)</button>
+        </div>
+      </div>
+    </div>

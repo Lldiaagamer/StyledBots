@@ -1,0 +1,7 @@
+<div class="page" id="p-ak">
+      <div class="page-hdr"><i class="fa-solid fa-key"></i><span data-lang="keys_manager">Keys Manager</span></div>
+      <button class="btn btn-neon" style="margin-bottom:16px" onclick="window.openM('m-ak')"><i class="fa-solid fa-plus"></i> <span data-lang="add_key">Add Key</span></button>
+      <button class="btn btn-danger" style="margin-bottom:16px;margin-left:8px" onclick="window.openBulkDelete()"><i class="fa-solid fa-trash"></i> Bulk Delete Keys</button>
+      <div class="search-wrap"><i class="fa-solid fa-magnifying-glass"></i><input class="search-inp" type="text" data-lang-placeholder="search_keys_placeholder" placeholder="Search keys..." oninput="window.filterAK(this.value)"></div>
+      <div class="card"><div class="tbl-wrap table-responsive"><table><thead><tr><th><i class="fa-solid fa-key"></i> Key</th><th><i class="fa-solid fa-box"></i> Product</th><th><i class="fa-solid fa-calendar"></i> Days</th><th><i class="fa-solid fa-tag"></i> Price</th><th>Status</th><th></th></tr></thead><tbody id="ak-tb"></tbody></table></div></div>
+    </div>

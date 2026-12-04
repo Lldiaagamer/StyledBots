@@ -1,0 +1,24 @@
+{
+  "pages": [
+    "p-ab",
+    "p-ak",
+    "p-ap",
+    "p-attempts",
+    "p-au",
+    "p-audit",
+    "p-bc",
+    "p-blocked_countries",
+    "p-dashboard",
+    "p-gen",
+    "p-hist",
+    "p-ipm",
+    "p-mystats",
+    "p-reset",
+    "p-ss",
+    "p-stats",
+    "p-support",
+    "p-ticket_manage",
+    "p-txn"
+  ],
+  "description": "License Manager pages - assembled at runtime via base64 loader"
+}

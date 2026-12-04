@@ -1,0 +1,657 @@
+[
+  {
+    "desc": "From shop panel",
+    "durations": [
+      {
+        "days": 1,
+        "price": 0.38
+      },
+      {
+        "days": 3,
+        "price": 0.8
+      },
+      {
+        "days": 7,
+        "price": 2.0
+      },
+      {
+        "days": 15,
+        "price": 3.9
+      },
+      {
+        "days": 30,
+        "price": 5.0
+      }
+    ],
+    "id": 1,
+    "name": "DRIP CLIENT - APKMOD + EXTERNAL",
+    "status": "active"
+  },
+  {
+    "desc": "From shop panel",
+    "durations": [
+      {
+        "days": 1,
+        "price": 0.38
+      },
+      {
+        "days": 3,
+        "price": 0.8
+      },
+      {
+        "days": 7,
+        "price": 2.0
+      },
+      {
+        "days": 30,
+        "price": 3.5
+      }
+    ],
+    "id": 2,
+    "name": "Drip Proxy Android",
+    "status": "active"
+  },
+  {
+    "desc": "From shop panel",
+    "durations": [
+      {
+        "days": 3,
+        "price": 2.0
+      },
+      {
+        "days": 7,
+        "price": 4.0
+      },
+      {
+        "days": 15,
+        "price": 5.0
+      },
+      {
+        "days": 30,
+        "price": 8.0
+      }
+    ],
+    "id": 3,
+    "name": "Pato Team Apkmod Blue",
+    "status": "active"
+  },
+  {
+    "desc": "From shop panel",
+    "durations": [
+      {
+        "days": 6,
+        "price": 0.4
+      },
+      {
+        "days": 12,
+        "price": 0.8
+      },
+      {
+        "days": 24,
+        "price": 1.2
+      },
+      {
+        "days": 168,
+        "price": 4.0
+      }
+    ],
+    "id": 4,
+    "name": "DRIP WIRE EXTARNAL",
+    "status": "active"
+  },
+  {
+    "desc": "From shop panel",
+    "durations": [
+      {
+        "days": 1,
+        "price": 1.0
+      },
+      {
+        "days": 7,
+        "price": 3.0
+      },
+      {
+        "days": 30,
+        "price": 6.0
+      }
+    ],
+    "id": 6,
+    "name": "Drip Client - Root Device",
+    "status": "active"
+  },
+  {
+    "desc": "From shop panel",
+    "durations": [
+      {
+        "days": 3,
+        "price": 3.0
+      },
+      {
+        "days": 7,
+        "price": 4.0
+      },
+      {
+        "days": 15,
+        "price": 6.0
+      },
+      {
+        "days": 30,
+        "price": 10.0
+      }
+    ],
+    "id": 7,
+    "name": "Pato Team Apkmod Orange",
+    "status": "active"
+  },
+  {
+    "desc": "From shop panel",
+    "durations": [
+      {
+        "days": 1,
+        "price": 0.8
+      },
+      {
+        "days": 7,
+        "price": 2.5
+      },
+      {
+        "days": 10,
+        "price": 3.0
+      },
+      {
+        "days": 30,
+        "price": 7.0
+      }
+    ],
+    "id": 8,
+    "name": "Hg Cheats Apk Mod",
+    "status": "active"
+  },
+  {
+    "desc": "From shop panel",
+    "durations": [
+      {
+        "days": 1,
+        "price": 0.8
+      },
+      {
+        "days": 7,
+        "price": 2.0
+      },
+      {
+        "days": 30,
+        "price": 6.0
+      }
+    ],
+    "id": 9,
+    "name": "Hg Cheats Proxy Apk",
+    "status": "active"
+  },
+  {
+    "desc": "From shop panel",
+    "durations": [
+      {
+        "days": 30,
+        "price": 4.0
+      },
+      {
+        "days": 60,
+        "price": 8.0
+      },
+      {
+        "days": 90,
+        "price": 10.0
+      }
+    ],
+    "id": 10,
+    "name": "Gbox Esign Cert",
+    "status": "active"
+  },
+  {
+    "desc": "From shop panel",
+    "durations": [
+      {
+        "days": 3,
+        "price": 2.5
+      },
+      {
+        "days": 7,
+        "price": 4.0
+      },
+      {
+        "days": 15,
+        "price": 6.0
+      },
+      {
+        "days": 30,
+        "price": 8.0
+      }
+    ],
+    "id": 11,
+    "name": "Pato Regedit Orange",
+    "status": "active"
+  },
+  {
+    "desc": "PUBG iOS",
+    "durations": [
+      {
+        "days": 30,
+        "price": 12.0
+      },
+      {
+        "days": 7,
+        "price": 6.0
+      },
+      {
+        "days": 1,
+        "price": 2.0
+      }
+    ],
+    "id": 12,
+    "name": "Oasis iOS",
+    "status": "active"
+  },
+  {
+    "desc": "PUBG iOS",
+    "durations": [
+      {
+        "days": 30,
+        "price": 14.0
+      },
+      {
+        "days": 7,
+        "price": 5.0
+      },
+      {
+        "days": 1,
+        "price": 1.0
+      }
+    ],
+    "id": 13,
+    "name": "KING MODS [iOS]",
+    "status": "active"
+  },
+  {
+    "desc": "PUBG iOS Jailbreak",
+    "durations": [
+      {
+        "days": 30,
+        "price": 20.0
+      },
+      {
+        "days": 7,
+        "price": 10.0
+      },
+      {
+        "days": 1,
+        "price": 2.0
+      }
+    ],
+    "id": 14,
+    "name": "Anubis [Jail Break]",
+    "status": "active"
+  },
+  {
+    "desc": "PUBG iOS",
+    "durations": [
+      {
+        "days": 30,
+        "price": 6.0
+      },
+      {
+        "days": 7,
+        "price": 3.0
+      },
+      {
+        "days": 1,
+        "price": 1.0
+      }
+    ],
+    "id": 15,
+    "name": "STAR iOS",
+    "status": "active"
+  },
+  {
+    "desc": "PUBG iOS",
+    "durations": [
+      {
+        "days": 30,
+        "price": 8.0
+      },
+      {
+        "days": 7,
+        "price": 4.0
+      },
+      {
+        "days": 1,
+        "price": 1.0
+      }
+    ],
+    "id": 16,
+    "name": "IOSZOON",
+    "status": "active"
+  },
+  {
+    "desc": "PUBG iOS",
+    "durations": [
+      {
+        "days": 30,
+        "price": 8.0
+      },
+      {
+        "days": 7,
+        "price": 4.0
+      },
+      {
+        "days": 1,
+        "price": 1.0
+      }
+    ],
+    "id": 17,
+    "name": "VN-HAX iOS",
+    "status": "active"
+  },
+  {
+    "desc": "PUBG iOS",
+    "durations": [
+      {
+        "days": 30,
+        "price": 8.0
+      },
+      {
+        "days": 7,
+        "price": 3.0
+      },
+      {
+        "days": 1,
+        "price": 1.0
+      }
+    ],
+    "id": 18,
+    "name": "DOLPHIN iOS",
+    "status": "active"
+  },
+  {
+    "desc": "PUBG iOS",
+    "durations": [
+      {
+        "days": 30,
+        "price": 6.0
+      },
+      {
+        "days": 7,
+        "price": 3.0
+      },
+      {
+        "days": 1,
+        "price": 1.0
+      }
+    ],
+    "id": 19,
+    "name": "EasyWin iOS",
+    "status": "active"
+  },
+  {
+    "desc": "iOS multi-game",
+    "durations": [
+      {
+        "days": 30,
+        "price": 12.0
+      },
+      {
+        "days": 7,
+        "price": 5.0
+      },
+      {
+        "days": 1,
+        "price": 1.5
+      }
+    ],
+    "id": 20,
+    "name": "CLOUD iOS [CODM-PUBG-MLBB...]",
+    "status": "active"
+  },
+  {
+    "desc": "PUBG Android Non-Root",
+    "durations": [
+      {
+        "days": 60,
+        "price": 6.5
+      },
+      {
+        "days": 30,
+        "price": 4.5
+      },
+      {
+        "days": 14,
+        "price": 3.0
+      },
+      {
+        "days": 7,
+        "price": 2.0
+      },
+      {
+        "days": 3,
+        "price": 1.4
+      },
+      {
+        "days": 1,
+        "price": 0.6
+      }
+    ],
+    "id": 21,
+    "name": "ZOLO Android [PUBG-DFM]",
+    "status": "active"
+  },
+  {
+    "desc": "PUBG Android Non-Root",
+    "durations": [
+      {
+        "days": 30,
+        "price": 4.0
+      },
+      {
+        "days": 7,
+        "price": 2.0
+      },
+      {
+        "days": 1,
+        "price": 1.3
+      }
+    ],
+    "id": 22,
+    "name": "NASA MOD",
+    "status": "active"
+  },
+  {
+    "desc": "PUBG Android Non-Root",
+    "durations": [
+      {
+        "days": 30,
+        "price": 14.0
+      },
+      {
+        "days": 7,
+        "price": 5.0
+      },
+      {
+        "days": 1,
+        "price": 1.0
+      }
+    ],
+    "id": 23,
+    "name": "KING MODS [Android]",
+    "status": "active"
+  },
+  {
+    "desc": "PUBG Android Non-Root",
+    "durations": [
+      {
+        "days": 30,
+        "price": 4.0
+      },
+      {
+        "days": 7,
+        "price": 2.0
+      },
+      {
+        "days": 1,
+        "price": 0.5
+      }
+    ],
+    "id": 24,
+    "name": "PIXEL RAID [Loader]",
+    "status": "active"
+  },
+  {
+    "desc": "PUBG Android Non-Root",
+    "durations": [
+      {
+        "days": 30,
+        "price": 4.0
+      },
+      {
+        "days": 7,
+        "price": 2.0
+      },
+      {
+        "days": 1,
+        "price": 0.5
+      }
+    ],
+    "id": 25,
+    "name": "GBD MOD",
+    "status": "active"
+  },
+  {
+    "desc": "PUBG Android Non-Root",
+    "durations": [
+      {
+        "days": 30,
+        "price": 4.0
+      },
+      {
+        "days": 7,
+        "price": 2.0
+      },
+      {
+        "days": 1,
+        "price": 0.5
+      }
+    ],
+    "id": 26,
+    "name": "ZERO LOADER",
+    "status": "active"
+  },
+  {
+    "desc": "PUBG Android Non-Root",
+    "durations": [
+      {
+        "days": 30,
+        "price": 10.0
+      },
+      {
+        "days": 7,
+        "price": 5.0
+      },
+      {
+        "days": 1,
+        "price": 1.0
+      }
+    ],
+    "id": 27,
+    "name": "SHIELD",
+    "status": "active"
+  },
+  {
+    "desc": "PUBG Android Non-Root",
+    "durations": [
+      {
+        "days": 30,
+        "price": 9.5
+      },
+      {
+        "days": 7,
+        "price": 4.5
+      },
+      {
+        "days": 1,
+        "price": 1.0
+      }
+    ],
+    "id": 28,
+    "name": "AX AEROX",
+    "status": "active"
+  },
+  {
+    "id": 29,
+    "name": "Devil Xit Proxy",
+    "desc": "Devil Xit Proxy",
+    "status": "active",
+    "durations": [
+      {
+        "days": 1,
+        "amount": 1,
+        "unit": "hour",
+        "price": 0.5,
+        "label": "1 Hour"
+      },
+      {
+        "days": 3,
+        "amount": 3,
+        "unit": "hour",
+        "price": 1.0,
+        "label": "3 Hours"
+      },
+      {
+        "days": 6,
+        "amount": 6,
+        "unit": "hour",
+        "price": 1.5,
+        "label": "6 Hours"
+      },
+      {
+        "days": 12,
+        "amount": 12,
+        "unit": "hour",
+        "price": 2.0,
+        "label": "12 Hours"
+      },
+      {
+        "days": 24,
+        "amount": 24,
+        "unit": "hour",
+        "price": 2.5,
+        "label": "24 Hours"
+      },
+      {
+        "days": 72,
+        "amount": 3,
+        "unit": "day",
+        "price": 3.5,
+        "label": "3 Days"
+      },
+      {
+        "days": 168,
+        "amount": 7,
+        "unit": "day",
+        "price": 4.5,
+        "label": "7 Days"
+      },
+      {
+        "days": 360,
+        "amount": 15,
+        "unit": "day",
+        "price": 6.0,
+        "label": "15 Days"
+      },
+      {
+        "days": 720,
+        "amount": 30,
+        "unit": "day",
+        "price": 8.0,
+        "label": "30 Days"
+      }
+    ]
+  }
+]
